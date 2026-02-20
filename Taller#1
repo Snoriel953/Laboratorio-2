@@ -1,0 +1,12 @@
+try:
+    numero = float(input("Ingresa un número: "))
+    
+    if numero > 0:
+        print(" POSITIVO")
+    elif numero < 0:
+        print(" NEGATIVO")
+    else:
+        print(" CERO")
+        
+except ValueError:
+    print("¡Eso no es un número válido!")
